@@ -82,8 +82,12 @@ export function TopBar() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -8, scale: 0.98 }}
               transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-              className="absolute right-0 top-12 w-80 glass-strong rounded-2xl shadow-glass overflow-hidden z-50 border border-white/10"
-              style={{ backgroundColor: 'rgba(15, 15, 24, 0.92)' }}
+              className="absolute right-0 top-12 w-80 rounded-2xl shadow-glass overflow-hidden z-50 border border-white/10"
+              style={{
+                background: 'linear-gradient(180deg, #14141d 0%, #0e0e16 100%)',
+                boxShadow:
+                  '0 24px 60px -12px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.04)',
+              }}
             >
               <div className="px-4 py-3 border-b border-white/[0.06] flex items-center justify-between">
                 <span className="text-[11px] uppercase tracking-[0.18em] text-ink-muted">
